@@ -28,7 +28,7 @@ h1 {
 }
 
 h3 {
-  
+  width: min(90%, 70ch);
   color:white;
   font-size: clamp(3rem, 2vw, 2rem);
   text-align: center;
@@ -36,9 +36,9 @@ h3 {
 }
 
 p {
-  width: min(80%, 70ch);
+  width: min(90%, 70ch);
   color:white;
-  font-size: clamp(2rem, 1vw, 2rem);
+  font-size: clamp(1.6rem, 1vw, 2rem);
   text-align: center;
   font-family: 'Satisfy', cursive;
 }
