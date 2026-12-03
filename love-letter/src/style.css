@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Satisfy&display=swap');
+
 canvas {
   position: fixed;
   top: 0;
@@ -6,12 +8,37 @@ canvas {
 
 main {
   position: absolute;
+  left: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+}
+
+main > * {
+  margin: 0;
 }
 
 h1 {
-  color:white ;
+  color:white;
+  font-size: clamp(5rem, 8vw, 6rem);
+  text-align: center;
+  font-family: 'Satisfy', cursive;
+}
+
+h3 {
+  
+  color:white;
+  font-size: clamp(3rem, 2vw, 2rem);
+  text-align: center;
+  font-family: 'Satisfy', cursive;
 }
 
 p {
-  color:white ;
+  width: min(80%, 70ch);
+  color:white;
+  font-size: clamp(2rem, 1vw, 2rem);
+  text-align: center;
+  font-family: 'Satisfy', cursive;
 }
